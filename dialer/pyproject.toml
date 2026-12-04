@@ -1,0 +1,18 @@
+[project]
+name = "poc-dialer"
+version = "0.1.0"
+description = "Asterisk ARI を使った大量発信ジョブ（同時発信数の上限・再発信・結果記録）の検証用実装"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "httpx>=0.27",
+  "websockets>=13",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+markers = ["integration: 起動中の Asterisk(ARI) に実際に発信する結合テスト"]

@@ -1,0 +1,6 @@
+  ✓  1 e2e/dialer.spec.ts:4:1 › 05 大量発信: 20件を同時発信数4で発信 → 再発信 → 結果の集計と CSV (49.7s)
+  ✓  2 e2e/softphone.spec.ts:5:3 › WebRTC×SIP ソフトフォン › 01 登録 → 7000(エコー)へ発信 → 音声が往復 → 切断 (4.9s)
+  ✓  3 e2e/softphone.spec.ts:26:3 › WebRTC×SIP ソフトフォン › 02 内線発着信 → 保留/再開 → ブラインド転送 → 切断 (9.8s)
+  ✓  4 e2e/softphone.spec.ts:75:3 › WebRTC×SIP ソフトフォン › 03 障害の再現: 認証失敗（パスワード誤り） (548ms)
+  ✓  5 e2e/softphone.spec.ts:83:3 › WebRTC×SIP ソフトフォン › 04 障害の再現: TURN に届かず ICE 候補なし → SDP/ICE 交渉失敗を検知して切断 (1.2s)
+  5 passed (1.1m)

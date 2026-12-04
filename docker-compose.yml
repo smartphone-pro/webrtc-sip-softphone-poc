@@ -1,0 +1,25 @@
+# 検証用の構成: Asterisk(PBX) / dialer(大量発信 API: FastAPI + ARI)
+services:
+  asterisk:
+    build: ./asterisk
+    container_name: poc-asterisk
+    # コンテナ既定のホスト名（16進のID）は数字始まりで SIP.js が From/Contact を解析できないため固定する
+    hostname: pbx
+    ports:
+      - "8088:8088/tcp"        # SIP over WebSocket と ARI
+      - "5060:5060/udp"
+      - "10000-10049:10000-10049/udp"   # RTP（範囲を固定）
+    restart: unless-stopped
+
+  dialer:
+    build: ./dialer
+    container_name: poc-dialer
+    environment:
+      ARI_URL: http://asterisk:8088
+      ARI_USER: dialer
+      ARI_PASSWORD: dialer-secret
+    ports:
+      - "8000:8000"
+    depends_on:
+      - asterisk
+    restart: unless-stopped

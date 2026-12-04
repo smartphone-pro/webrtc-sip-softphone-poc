@@ -1,0 +1,14 @@
+tests/test_api.py::test_campaign_lifecycle_and_csv PASSED
+tests/test_api.py::test_invalid_number_is_rejected PASSED
+tests/test_ari_integration.py::test_real_calls_through_asterisk PASSED
+tests/test_engine.py::test_concurrency_limit_is_respected PASSED
+tests/test_engine.py::test_retry_until_answered_and_give_up_after_max_attempts PASSED
+tests/test_engine.py::test_retry_wait_does_not_hold_a_slot PASSED
+tests/test_engine.py::test_rate_limit_spaces_out_call_starts PASSED
+tests/test_engine.py::test_stop_cancels_pending_numbers PASSED
+tests/test_engine.py::test_originator_exception_is_recorded_as_failed PASSED
+tests/test_engine.py::test_outcome_from_q850_cause[17-busy] PASSED
+tests/test_engine.py::test_outcome_from_q850_cause[19-no_answer] PASSED
+tests/test_engine.py::test_outcome_from_q850_cause[34-congestion] PASSED
+tests/test_engine.py::test_outcome_from_q850_cause[16-failed] PASSED
+======================== 13 passed, 1 warning in 13.63s ========================

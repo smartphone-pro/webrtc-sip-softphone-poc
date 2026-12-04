@@ -1,0 +1,9 @@
+node_modules/
+web/test-results/
+web/playwright-report/
+web/dist/
+dialer/.venv/
+dialer/.pytest_cache/
+__pycache__/
+*.sqlite3
+.DS_Store
